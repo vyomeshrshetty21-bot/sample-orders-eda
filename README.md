@@ -3,8 +3,8 @@
 Exploratory Data Analysis (EDA) on the sample orders dataset.
 
 ## Files
-- Notebook: your EDA `.ipynb` file (with outputs/charts rendered)
-- Dataset: `sample_orders_cleaned.csv`
+- Notebook: `Task 3.ipynb` (with outputs/charts rendered)
+- Dataset: `sample_orders.csv`
 
 ## Data Checks & Charts
 - Missing values: `0` across columns
