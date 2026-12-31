@@ -1,7 +1,12 @@
 # sample-orders-eda
-git init
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git add .
-git commit -m "Add EDA notebook and README"
-git branch -M main
-git push -u origin main
+
+Exploratory Data Analysis (EDA) on the sample orders dataset.
+
+## Files
+- Notebook: your EDA `.ipynb` file (with outputs/charts rendered)
+- Dataset: `sample_orders_cleaned.csv`
+
+## Data Checks & Charts
+- Missing values: `0` across columns
+- Duplicate `order_id`: `0`
+- Visualisations: Top Categories, Revenue Distribution, Revenue Density (KDE)
